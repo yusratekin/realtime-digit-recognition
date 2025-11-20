@@ -1,0 +1,22 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# macOS filesystem noise
+.DS_Store
+
+# Model / weight artifacts
+*.h5
+*.hdf5
+
+# IDE/project settings
+.idea/
+.vscode/
+
